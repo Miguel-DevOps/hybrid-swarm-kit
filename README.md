@@ -5,17 +5,7 @@
 ![Orchestrator](https://img.shields.io/badge/Orchestrator-Docker_Swarm-2496ED?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-> ⚠️ **SECURITY NOTICE — SANITIZATION IN PROGRESS**
->
-> This **infrastructure reference architecture** powers the production environment of a **confidential client’s portfolio within the IT industry**.
->
-> To protect client data and internal systems, the codebase is undergoing a **security audit** to remove:
-> - Sensitive credentials  
-> - `.env` files  
-> - Proprietary logic  
->
-> **Estimated public release:** **Q1 2026**  
-> Until then, architecture documentation and sanitized technical snippets are provided below.
+> Archived. This repository documents a reference architecture I operated for a confidential client. The code will not be published. The public, reproducible version of this work lives in [Developmi/platform-labs](https://github.com/Developmi/platform-labs).
 
 ---
 
