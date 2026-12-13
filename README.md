@@ -1,6 +1,6 @@
 # The Hybrid Swarm Protocol (HSP)
 
-![Status](https://img.shields.io/badge/Status-Security_Audit-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Archived-lightgrey?style=for-the-badge)
 ![Infrastructure](https://img.shields.io/badge/Infrastructure-Hybrid_Cloud-blue?style=for-the-badge)
 ![Orchestrator](https://img.shields.io/badge/Orchestrator-Docker_Swarm-2496ED?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
